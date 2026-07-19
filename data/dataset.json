@@ -1,0 +1,362 @@
+[
+  {
+    "timestamp": "2024-04-01T00:00:00Z",
+    "metric": "cpu_usage",
+    "value": 90.44,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2024-04-01T01:00:00Z",
+    "metric": "cpu_usage",
+    "value": 50.56,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T02:00:00Z",
+    "metric": "cpu_usage",
+    "value": 53.74,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T03:00:00Z",
+    "metric": "cpu_usage",
+    "value": 56.33,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T04:00:00Z",
+    "metric": "cpu_usage",
+    "value": 58.35,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T05:00:00Z",
+    "metric": "cpu_usage",
+    "value": 58.23,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T06:00:00Z",
+    "metric": "cpu_usage",
+    "value": 59.31,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T07:00:00Z",
+    "metric": "cpu_usage",
+    "value": 57.93,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T08:00:00Z",
+    "metric": "cpu_usage",
+    "value": 59.73,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T09:00:00Z",
+    "metric": "cpu_usage",
+    "value": 59.23,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T10:00:00Z",
+    "metric": "cpu_usage",
+    "value": 60.5,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T11:00:00Z",
+    "metric": "cpu_usage",
+    "value": 58.27,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T12:00:00Z",
+    "metric": "cpu_usage",
+    "value": 93.27,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2024-04-01T13:00:00Z",
+    "metric": "cpu_usage",
+    "value": 53.86,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T14:00:00Z",
+    "metric": "cpu_usage",
+    "value": 54.75,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T15:00:00Z",
+    "metric": "cpu_usage",
+    "value": 52.69,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T16:00:00Z",
+    "metric": "cpu_usage",
+    "value": 48.92,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T17:00:00Z",
+    "metric": "cpu_usage",
+    "value": 45.83,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T18:00:00Z",
+    "metric": "cpu_usage",
+    "value": 45.62,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T19:00:00Z",
+    "metric": "cpu_usage",
+    "value": 43.87,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T20:00:00Z",
+    "metric": "cpu_usage",
+    "value": 43.52,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T21:00:00Z",
+    "metric": "cpu_usage",
+    "value": 41.67,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T22:00:00Z",
+    "metric": "cpu_usage",
+    "value": 40.51,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T23:00:00Z",
+    "metric": "cpu_usage",
+    "value": 40.36,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T24:00:00Z",
+    "metric": "cpu_usage",
+    "value": 70.77,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2024-04-01T25:00:00Z",
+    "metric": "cpu_usage",
+    "value": 38.66,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T26:00:00Z",
+    "metric": "cpu_usage",
+    "value": 42.93,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T27:00:00Z",
+    "metric": "cpu_usage",
+    "value": 43.63,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T28:00:00Z",
+    "metric": "cpu_usage",
+    "value": 42.87,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T29:00:00Z",
+    "metric": "cpu_usage",
+    "value": 46.91,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T30:00:00Z",
+    "metric": "cpu_usage",
+    "value": 47.29,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T31:00:00Z",
+    "metric": "cpu_usage",
+    "value": 47.58,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T32:00:00Z",
+    "metric": "cpu_usage",
+    "value": 52.59,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T33:00:00Z",
+    "metric": "cpu_usage",
+    "value": 53.45,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T34:00:00Z",
+    "metric": "cpu_usage",
+    "value": 56.67,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T35:00:00Z",
+    "metric": "cpu_usage",
+    "value": 57.29,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T36:00:00Z",
+    "metric": "cpu_usage",
+    "value": 97.28,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2024-04-01T37:00:00Z",
+    "metric": "cpu_usage",
+    "value": 60.13,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T38:00:00Z",
+    "metric": "cpu_usage",
+    "value": 61.27,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T39:00:00Z",
+    "metric": "cpu_usage",
+    "value": 59.31,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T40:00:00Z",
+    "metric": "cpu_usage",
+    "value": 60.01,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T41:00:00Z",
+    "metric": "cpu_usage",
+    "value": 60.21,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T42:00:00Z",
+    "metric": "cpu_usage",
+    "value": 57.21,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T43:00:00Z",
+    "metric": "cpu_usage",
+    "value": 58.74,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T44:00:00Z",
+    "metric": "cpu_usage",
+    "value": 56.97,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T45:00:00Z",
+    "metric": "cpu_usage",
+    "value": 52.32,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T46:00:00Z",
+    "metric": "cpu_usage",
+    "value": 52.59,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T47:00:00Z",
+    "metric": "cpu_usage",
+    "value": 49.72,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T48:00:00Z",
+    "metric": "cpu_usage",
+    "value": 87.32,
+    "is_anomaly": true
+  },
+  {
+    "timestamp": "2024-04-01T49:00:00Z",
+    "metric": "cpu_usage",
+    "value": 48.21,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T50:00:00Z",
+    "metric": "cpu_usage",
+    "value": 44.77,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T51:00:00Z",
+    "metric": "cpu_usage",
+    "value": 41.45,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T52:00:00Z",
+    "metric": "cpu_usage",
+    "value": 41.7,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T53:00:00Z",
+    "metric": "cpu_usage",
+    "value": 41.89,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T54:00:00Z",
+    "metric": "cpu_usage",
+    "value": 42.01,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T55:00:00Z",
+    "metric": "cpu_usage",
+    "value": 40.86,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T56:00:00Z",
+    "metric": "cpu_usage",
+    "value": 38.37,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T57:00:00Z",
+    "metric": "cpu_usage",
+    "value": 42.67,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T58:00:00Z",
+    "metric": "cpu_usage",
+    "value": 42.18,
+    "is_anomaly": false
+  },
+  {
+    "timestamp": "2024-04-01T59:00:00Z",
+    "metric": "cpu_usage",
+    "value": 41.4,
+    "is_anomaly": false
+  }
+]
