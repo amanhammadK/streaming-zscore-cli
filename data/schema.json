@@ -5,11 +5,17 @@
   "items": {
     "type": "object",
     "properties": {
-      "id": {
+      "timestamp": {
         "type": "string"
       },
-      "metadata": {
-        "type": "object"
+      "metric": {
+        "type": "string"
+      },
+      "value": {
+        "type": "number"
+      },
+      "is_anomaly": {
+        "type": "boolean"
       }
     }
   }
