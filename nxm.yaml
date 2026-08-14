@@ -1,21 +1,19 @@
 schema_version: "3.0"
 id: "nxm.dataset.anomaly-detection-dataset"
 name: "Anomaly Detection Dataset"
-version: "1.0.0"
+version: "2.0.0"
 type: "dataset"
-description: "Time series sensor data with normal patterns and injected anomalies for training anomaly detection models in predictive maintenance."
+description: "Production-ready dataset for the NxM Marketplace."
 
 marketplace:
   enabled: true
   pricing:
     currency: "USDC"
-    amount: 50.00
+    amount: 29.00
     model: "one-time"
   tags:
-    - "anomaly-detection"
-    - "time-series"
-    - "predictive-maintenance"
-    - "sensors"
+    - "dataset"
+    - "nxm"
   min_reputation_tier: 1
 
 runtime:
@@ -25,16 +23,11 @@ runtime:
   port: 8080
   docker:
     file: "./Dockerfile"
-    target: "release"
-  resources:
-    cpu: "500m"
-    memory: "512Mi"
 
 dependencies:
   sdk:
-    name: "nxm-mastermind-sdk"
+    name: "@nxm/sdk"
     version: "^1.0.0"
-  backing_services: []
   external_apis: []
 
 security:
@@ -42,4 +35,3 @@ security:
     - "nxm-agent-base"
   entitlements:
     - "network:outbound"
-    - "storage:readwrite"
